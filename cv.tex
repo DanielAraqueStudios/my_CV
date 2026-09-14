@@ -16,7 +16,7 @@
     linkcolor=black,
     urlcolor=blue,
     pdfauthor={Daniel Garcia Araque},
-    pdftitle={Daniel Garcia Araque - Senior Software Engineer}
+    pdftitle={Daniel Garcia Araque - Software Architect}
 }
 
 % Section formatting
@@ -37,31 +37,44 @@
 % Header
 \begin{center}
     {\LARGE \textbf{Daniel Garcia Araque}} \\[4pt]
-    {\large Senior Software Engineer | Software Architect} \\[4pt]
+    {\large Software Architect | Senior Software Engineer} \\[4pt]
     Bogota, Colombia \\[4pt]
-    \href{mailto:est.daniel.garciaa@unimilitar.edu.co}{est.daniel.garciaa@unimilitar.edu.co} | 
+    \href{mailto:est.daniel.garciaa@unimilitar.edu.co}{est.daniel.garciaa@unimilitar.edu.co} |
     \href{https://github.com/DanielAraqueStudios}{github.com/DanielAraqueStudios}
 \end{center}
 
 % Summary
 \section{Summary}
-Software Engineer with 6+ years of professional experience designing and building production-grade B2B platforms with emphasis on scalable architecture, data integrity, and system reliability. Currently Full Stack Developer at Unión Agencia de Seguros, delivering 10+ production insurance tech systems. Previously 5 years at Quantum Software and Marketing building 20+ client projects across industries. Proven expertise in multi-site IoT infrastructure and cloud-native solutions using AWS. Strong advocate for documentation-driven development, modular design patterns, and long-term maintainability.
+Software Architect with 6+ years of professional experience designing and building production-grade B2B platforms with emphasis on scalable architecture, data integrity, and system reliability. Currently leading the technical team building the CAMVendors ecosystem at Reserve Study Institute -- a commercial property vendor marketplace and its analytics data warehouse -- owning architecture, security review, and delivery across a microservices backend and Angular frontend. Previously Full Stack Developer at Unión Agencia de Seguros, delivering 10+ production insurance tech systems, and 5 years at Quantum Software and Marketing building 20+ client projects across industries. Proven expertise in multi-site IoT infrastructure and cloud-native solutions using AWS. Strong advocate for documentation-driven development, modular design patterns, and long-term maintainability.
 
 % Skills
 \section{Skills}
-\textbf{Architecture:} Domain-Driven Design, Multi-tier Systems, API-first Design, Technical Documentation, ADRs \\
-\textbf{Backend:} Python, FastAPI, Pydantic, SQLAlchemy, Node.js, Express.js, REST APIs, WebSocket, MQTT \\
-\textbf{Frontend:} React, TypeScript, JavaScript, HTML/CSS \\
+\textbf{Architecture:} Microservices, Domain-Driven Design, Multi-tier Systems, API-first Design, Technical Documentation, ADRs \\
+\textbf{Backend:} Node.js, NestJS, Express.js, Python, FastAPI, Pydantic, SQLAlchemy, REST APIs, WebSocket, MQTT, RabbitMQ \\
+\textbf{Frontend:} Angular, React, TypeScript, JavaScript, HTML/CSS \\
 \textbf{Desktop/Mobile:} PyQt6, ReportLab, PyInstaller, Android (Java/Kotlin), Bluetooth/BLE \\
-\textbf{Data:} PostgreSQL, DynamoDB, Pandas, ETL Pipelines, Excel Automation (openpyxl) \\
-\textbf{DevOps:} Docker, AWS (IoT Core, Kinesis, CloudFormation), GitHub Actions, LocalStack \\
-\textbf{Security:} X.509 Certificates, mTLS, TLS 1.3, VPN IPsec \\
+\textbf{Data:} PostgreSQL, Prisma, pgvector, DynamoDB, Pandas, ETL Pipelines, Excel Automation (openpyxl) \\
+\textbf{DevOps:} Docker, AWS (IoT Core, Kinesis, CloudFormation, Terraform), GitHub Actions, LocalStack \\
+\textbf{Security:} Application Security Review, IDOR Remediation, X.509 Certificates, mTLS, TLS 1.3, VPN IPsec \\
+\textbf{Payments:} Stripe API, Transactional Integrity \\
 \textbf{Testing:} pytest, mypy, 90\%+ Test Coverage
 
 % Experience
 \section{Experience}
 
-\resumeSubheading{Full Stack Developer}{January 2025 -- Present}{Unión Agencia de Seguros}{Bogota, Colombia}
+\resumeSubheading{Software Architect}{March 2026 -- Present}{Reserve Study Institute}{Florida, USA (Remote)}
+\begin{itemize}[nosep, leftmargin=*]
+    \item Lead the technical team building the CAMVendors ecosystem: a commercial property vendor marketplace and its own analytics data warehouse, owning architecture decisions across a multi-service backend, Angular frontend, and analytics infrastructure
+    \item Designed a vendor deduplication engine (detection + conflict-review API) closing data-integrity gaps across the vendor database
+    \item Built a transactional email system from scratch, with templates wired via RabbitMQ across 5 microservices
+    \item Diagnosed and fixed a payment race condition in the Stripe checkout flow using atomic transaction guards and a DB-level uniqueness constraint, eliminating duplicate-charge risk
+    \item Designed a two-lane vendor classification pipeline using pgvector semantic search with an async LLM-review queue
+    \item Own architecture and security review across the codebase, leading remediation of critical issues including IDOR, unthrottled paid APIs, and concurrency bugs
+    \item Tech: NestJS, Angular, PostgreSQL, Prisma, RabbitMQ, Stripe, pgvector, AWS, Terraform
+\end{itemize}
+
+\vspace{6pt}
+\resumeSubheading{Full Stack Developer}{January 2025 -- March 2026}{Unión Agencia de Seguros}{Medellín, Colombia}
 \begin{itemize}[nosep, leftmargin=*]
     \item Developed Insurance Document Automation System (PyQt6 desktop app) with PDF generation, DIAN NIT validation, deployed as standalone .exe reducing document generation from hours to seconds
     \item Built Conciliator Softseguros Celer: reconciliation platform processing 50,000+ records with 100\% data integrity, 3-tier matching logic, and 90\%+ test coverage
@@ -87,6 +100,11 @@ Software Engineer with 6+ years of professional experience designing and buildin
 % Projects
 \section{Projects}
 
+\textbf{CAMVendors Ecosystem} -- Commercial property vendor marketplace + analytics data warehouse \\
+Designed a vendor deduplication engine, a two-lane semantic classification pipeline (pgvector + async LLM review), and an analytics warehouse ingesting FIPS geographic and UNIFORMAT II industry taxonomy data. Fixed a Stripe payment race condition with atomic transaction guards and a DB-level uniqueness constraint. Led remediation of critical security issues (IDOR, unthrottled paid APIs). \\
+\textit{Tech: NestJS, Angular, PostgreSQL, Prisma, RabbitMQ, Stripe, pgvector, AWS, Terraform}
+
+\vspace{4pt}
 \textbf{IoT Agriculture Platform} -- Multi-site smart farming infrastructure for 8 distributed sites \\
 Designed three-tier architecture (Edge + Cloud + Frontend) integrating 8,176 sensors, 2,024 RFID readers. Implemented IP addressing for 65,536 addresses, 48 VLANs, MQTT over TLS. Achieved 98.5\% uptime with <100ms latency. \\
 \textit{Tech: Python, FastAPI, React, PostgreSQL, AWS IoT Core, MQTT, LoRaWAN, Docker}
