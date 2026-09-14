@@ -1,6 +1,6 @@
 # Daniel Garcia Araque
 
-**Senior Software Engineer | Software Architect**
+**Software Architect | Senior Software Engineer**
 
 Bogota, Colombia
 
@@ -10,7 +10,7 @@ Bogota, Colombia
 
 ## Professional Summary
 
-Software Engineer with **6+ years of professional experience** designing and building **production-grade B2B platforms** with emphasis on **scalable architecture**, **data integrity**, and **system reliability**. Currently Full Stack Developer at **Unión Agencia de Seguros**, delivering **10+ production insurance tech systems**. Previously 5 years at **Quantum Software and Marketing** building 20+ client projects across industries. Proven expertise in multi-site IoT infrastructure and cloud-native solutions using AWS. Strong advocate for **documentation-driven development**, modular design patterns, and long-term maintainability. Demonstrated ability to lead technical decision-making, define standards, and collaborate with business stakeholders to translate requirements into robust, sustainable systems. English: C1 (Advanced).
+Software Architect with **6+ years of professional experience** designing and building **production-grade B2B platforms** with emphasis on **scalable architecture**, **data integrity**, and **system reliability**. Currently leading the technical team building the **CAMVendors ecosystem** at **Reserve Study Institute** — a commercial property vendor marketplace and its own analytics data warehouse — owning architecture decisions, security review, and delivery across a microservices backend and Angular frontend. Previously Full Stack Developer at **Unión Agencia de Seguros**, delivering **10+ production insurance tech systems**, and 5 years at **Quantum Software and Marketing** building 20+ client projects across industries. Proven expertise in multi-site IoT infrastructure and cloud-native solutions using AWS. Strong advocate for **documentation-driven development**, modular design patterns, and long-term maintainability. Demonstrated ability to lead technical decision-making, define standards, and collaborate with business stakeholders to translate requirements into robust, sustainable systems. English: C1 (Advanced).
 
 ---
 
@@ -74,6 +74,33 @@ Software Engineer with **6+ years of professional experience** designing and bui
 ---
 
 ## Selected Projects
+
+### CAMVendors Ecosystem
+**Commercial Property Vendor Marketplace + Analytics Data Warehouse** | Reserve Study Institute
+
+**Context:** Leading the technical team building the full ecosystem behind a commercial property vendor marketplace: the core operational platform plus a dedicated analytics data warehouse feeding it real-time intelligence.
+
+**Role:** Software Architect / Technical Lead
+
+**Architecture:** Microservices backend (NestJS) with an Angular frontend and a shared PostgreSQL analytics warehouse, connected via RabbitMQ for asynchronous, cross-service messaging.
+
+**Key Technical Decisions:**
+- Designed a vendor deduplication engine (detection + conflict-review API) closing data-integrity gaps across the vendor database
+- Built a transactional email system from scratch, with templates wired via RabbitMQ across 5 microservices
+- Diagnosed and fixed a payment race condition in the Stripe checkout flow using atomic transaction guards and a DB-level uniqueness constraint
+- Extended the affiliate program with a multi-modal vendor-import system: CSV/Excel upload, downloadable templates, manual entry, and free-text email extraction
+- Built the analytics data warehouse ingesting geographic (FIPS) and industry taxonomy (UNIFORMAT II) reference data into a shared PostgreSQL database, exposed via REST APIs
+- Designed a two-lane vendor classification system using pgvector semantic search with an async LLM-review queue
+- Own architecture and security review across the codebase, leading remediation of critical issues (IDOR, unthrottled paid APIs, concurrency bugs)
+
+**Impact:**
+- Eliminated duplicate-charge risk in the payment flow
+- Closed critical security gaps (IDOR, API rate limiting) through direct code and security review
+- Delivered a working reference-data pipeline (FIPS + UNIFORMAT II) powering real-time platform intelligence
+
+**Technologies:** NestJS, Angular, PostgreSQL, Prisma, RabbitMQ, Stripe, pgvector, AWS, Terraform
+
+---
 
 ### Conciliator Softseguros Celer
 **Insurance Data Reconciliation Platform** | Production System
@@ -399,9 +426,29 @@ Software Engineer with **6+ years of professional experience** designing and bui
 
 ## Work Experience
 
+### Software Architect
+**Reserve Study Institute** | Florida, USA (Remote)  
+*March 2026 – Present*
+
+Leading the technical team building the full ecosystem behind CAMVendors, a commercial property vendor marketplace: the core operational platform plus a dedicated analytics data warehouse feeding it real-time intelligence.
+
+**Key Achievements:**
+- Direct architecture, code reviews, and technical decisions across the team's microservices backend, Angular frontend, and analytics infrastructure
+- Designed a **vendor deduplication engine** (detection + conflict-review API) closing data-integrity gaps across the vendor database
+- Built a **transactional email system** from scratch, with templates wired via RabbitMQ across 5 microservices
+- Diagnosed and fixed a **payment race condition** in the Stripe checkout flow with atomic transaction guards and a DB-level uniqueness constraint, eliminating duplicate-charge risk
+- Extended the affiliate program with a multi-modal vendor-import system (CSV/Excel upload, templates, manual entry, free-text email extraction)
+- Built the **analytics data warehouse** ingesting FIPS geographic and UNIFORMAT II industry taxonomy reference data into PostgreSQL, exposed via REST APIs
+- Designed a **two-lane vendor classification system** using pgvector semantic search with an async LLM-review queue
+- Own architecture and security review across the codebase; led remediation of critical issues (IDOR, unthrottled paid APIs, concurrency bugs)
+
+**Technologies:** NestJS, Angular, PostgreSQL, Prisma, RabbitMQ, Stripe, pgvector, AWS, Terraform
+
+---
+
 ### Full Stack Developer
-**Unión Agencia de Seguros** | Bogota, Colombia  
-*January 2025 – Present*
+**Unión Agencia de Seguros** | Medellín, Colombia  
+*January 2025 – March 2026*
 
 Full-stack developer for insurance agency, designing and building production systems for internal operations and client-facing tools.
 
@@ -522,8 +569,8 @@ Centro Vocacional Legionarios de Cristo | Rionegro, Antioquia
 
 ## Keywords
 
-Python, FastAPI, Pandas, PostgreSQL, AWS IoT Core, CloudFormation, Docker, REST API, MQTT, TypeScript, React, Node.js, Pydantic, SQLAlchemy, openpyxl, DynamoDB, Kinesis, X.509, TLS, VPN, LoRaWAN, ESP32, C++, CI/CD, GitHub Actions, LocalStack, Terraform, Infrastructure as Code, B2B Platforms, Insurance Tech, IoT, Edge Computing, Data Pipelines, ETL, System Architecture, Technical Leadership, PyQt6, ReportLab, PDF Generation, Desktop Applications, PyInstaller, DIAN API, Colombian Tax Integration, Technical Consulting, WhatsApp API, Client Delivery, Android Development, Bluetooth, Mobile Apps, Express.js, WebSocket, Industrial Automation, Document Automation, Conveyor Systems, State Machine Design
+Software Architect, NestJS, Angular, Microservices Architecture, PostgreSQL, Prisma, RabbitMQ, Stripe API, pgvector, Semantic Search, AWS, Terraform, Application Security Review, IDOR Remediation, Python, FastAPI, Pandas, AWS IoT Core, CloudFormation, Docker, REST API, MQTT, TypeScript, React, Node.js, Pydantic, SQLAlchemy, openpyxl, DynamoDB, Kinesis, X.509, TLS, VPN, LoRaWAN, ESP32, C++, CI/CD, GitHub Actions, LocalStack, Infrastructure as Code, B2B Platforms, Insurance Tech, IoT, Edge Computing, Data Pipelines, ETL, System Architecture, Technical Leadership, PyQt6, ReportLab, PDF Generation, Desktop Applications, PyInstaller, DIAN API, Colombian Tax Integration, Technical Consulting, WhatsApp API, Client Delivery, Android Development, Bluetooth, Mobile Apps, Express.js, WebSocket, Industrial Automation, Document Automation, Conveyor Systems, State Machine Design
 
 ---
 
-*Last Updated: February 2026*
+*Last Updated: September 2026*
