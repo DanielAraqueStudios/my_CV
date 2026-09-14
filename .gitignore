@@ -42,3 +42,14 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.bak
+
+# Ruflo local secrets and runtime data
+.env
+.env.local
+.env.*.local
+
+# Claude Code / Ruflo tooling (local-only, not part of the project)
+.claude/
+.claude-flow/
+.swarm/
+CLAUDE.md
