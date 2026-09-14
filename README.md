@@ -1,6 +1,6 @@
 # Daniel Garcia Araque
 
-**Software Architect | Senior Software Engineer**
+**Senior Software Lead Architect**
 
 Bogota, Colombia
 
@@ -10,7 +10,7 @@ Bogota, Colombia
 
 ## Professional Summary
 
-Software Architect with **6+ years of professional experience** designing and building **production-grade B2B platforms** with emphasis on **scalable architecture**, **data integrity**, and **system reliability**. Currently leading the technical team building the **CAMVendors ecosystem** at **Reserve Study Institute** — a commercial property vendor marketplace and its own analytics data warehouse — owning architecture decisions, security review, and delivery across a microservices backend and Angular frontend. Previously Full Stack Developer at **Unión Agencia de Seguros**, delivering **10+ production insurance tech systems**, and 5 years at **Quantum Software and Marketing** building 20+ client projects across industries. Proven expertise in multi-site IoT infrastructure and cloud-native solutions using AWS. Strong advocate for **documentation-driven development**, modular design patterns, and long-term maintainability. Demonstrated ability to lead technical decision-making, define standards, and collaborate with business stakeholders to translate requirements into robust, sustainable systems. English: C1 (Advanced).
+Senior Software Lead Architect with **6+ years of professional experience** designing and building **production-grade B2B platforms** with emphasis on **scalable architecture**, **data integrity**, and **system reliability**. Currently leading and managing the technical team building the **CAMVendors ecosystem** at **Reserve Study Institute** — a commercial property vendor marketplace and its own analytics data warehouse — owning architecture decisions, security review, and delivery across a microservices backend and Angular frontend. Previously Full Stack Developer at **Unión Agencia de Seguros**, delivering **10+ production insurance tech systems**, and 5 years at **Quantum Software and Marketing** building 20+ client projects across industries. Proven expertise in multi-site IoT infrastructure and cloud-native solutions using AWS. Strong advocate for **documentation-driven development**, modular design patterns, and long-term maintainability. Demonstrated ability to lead technical decision-making, define standards, and collaborate with business stakeholders to translate requirements into robust, sustainable systems. English: C1 (Advanced).
 
 ---
 
@@ -80,7 +80,7 @@ Software Architect with **6+ years of professional experience** designing and bu
 
 **Context:** Leading the technical team building the full ecosystem behind a commercial property vendor marketplace: the core operational platform plus a dedicated analytics data warehouse feeding it real-time intelligence.
 
-**Role:** Software Architect / Technical Lead
+**Role:** Senior Software Lead Architect / Engineering Manager
 
 **Architecture:** Microservices backend (NestJS) with an Angular frontend and a shared PostgreSQL analytics warehouse, connected via RabbitMQ for asynchronous, cross-service messaging.
 
@@ -426,14 +426,14 @@ Software Architect with **6+ years of professional experience** designing and bu
 
 ## Work Experience
 
-### Software Architect
+### Senior Software Lead Architect
 **Reserve Study Institute** | Florida, USA (Remote)  
 *March 2026 – Present*
 
-Leading the technical team building the full ecosystem behind CAMVendors, a commercial property vendor marketplace: the core operational platform plus a dedicated analytics data warehouse feeding it real-time intelligence.
+Leading and managing the technical team building the full ecosystem behind CAMVendors, a commercial property vendor marketplace: the core operational platform plus a dedicated analytics data warehouse feeding it real-time intelligence.
 
 **Key Achievements:**
-- Direct architecture, code reviews, and technical decisions across the team's microservices backend, Angular frontend, and analytics infrastructure
+- Manage and lead the engineering team: direct architecture, code reviews, and technical decisions across the team's microservices backend, Angular frontend, and analytics infrastructure
 - Designed a **vendor deduplication engine** (detection + conflict-review API) closing data-integrity gaps across the vendor database
 - Built a **transactional email system** from scratch, with templates wired via RabbitMQ across 5 microservices
 - Diagnosed and fixed a **payment race condition** in the Stripe checkout flow with atomic transaction guards and a DB-level uniqueness constraint, eliminating duplicate-charge risk
@@ -569,7 +569,7 @@ Centro Vocacional Legionarios de Cristo | Rionegro, Antioquia
 
 ## Keywords
 
-Software Architect, NestJS, Angular, Microservices Architecture, PostgreSQL, Prisma, RabbitMQ, Stripe API, pgvector, Semantic Search, AWS, Terraform, Application Security Review, IDOR Remediation, Python, FastAPI, Pandas, AWS IoT Core, CloudFormation, Docker, REST API, MQTT, TypeScript, React, Node.js, Pydantic, SQLAlchemy, openpyxl, DynamoDB, Kinesis, X.509, TLS, VPN, LoRaWAN, ESP32, C++, CI/CD, GitHub Actions, LocalStack, Infrastructure as Code, B2B Platforms, Insurance Tech, IoT, Edge Computing, Data Pipelines, ETL, System Architecture, Technical Leadership, PyQt6, ReportLab, PDF Generation, Desktop Applications, PyInstaller, DIAN API, Colombian Tax Integration, Technical Consulting, WhatsApp API, Client Delivery, Android Development, Bluetooth, Mobile Apps, Express.js, WebSocket, Industrial Automation, Document Automation, Conveyor Systems, State Machine Design
+Senior Software Lead Architect, Engineering Management, Team Leadership, NestJS, Angular, Microservices Architecture, PostgreSQL, Prisma, RabbitMQ, Stripe API, pgvector, Semantic Search, AWS, Terraform, Application Security Review, IDOR Remediation, Python, FastAPI, Pandas, AWS IoT Core, CloudFormation, Docker, REST API, MQTT, TypeScript, React, Node.js, Pydantic, SQLAlchemy, openpyxl, DynamoDB, Kinesis, X.509, TLS, VPN, LoRaWAN, ESP32, C++, CI/CD, GitHub Actions, LocalStack, Infrastructure as Code, B2B Platforms, Insurance Tech, IoT, Edge Computing, Data Pipelines, ETL, System Architecture, Technical Leadership, PyQt6, ReportLab, PDF Generation, Desktop Applications, PyInstaller, DIAN API, Colombian Tax Integration, Technical Consulting, WhatsApp API, Client Delivery, Android Development, Bluetooth, Mobile Apps, Express.js, WebSocket, Industrial Automation, Document Automation, Conveyor Systems, State Machine Design
 
 ---
 
