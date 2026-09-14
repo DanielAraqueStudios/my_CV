@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Daniel Garcia Araque | Senior Software Engineer & Architect</title>
-    <meta name="description" content="Senior Software Engineer specializing in B2B platforms, insurance tech, IoT systems, and cloud-native solutions. 8+ production systems, 20+ client projects.">
-    <meta name="keywords" content="Software Engineer, Software Architect, Python, FastAPI, AWS, IoT, Insurance Tech, B2B Platforms, PostgreSQL, React">
+    <title>Daniel Garcia Araque | Software Architect</title>
+    <meta name="description" content="Software Architect leading microservices and data architecture for B2B marketplace platforms. 10+ production systems, 20+ client projects, expertise across Node.js, Python, and AWS.">
+    <meta name="keywords" content="Software Architect, Software Engineer, Node.js, NestJS, Angular, Python, FastAPI, AWS, Microservices, IoT, Insurance Tech, B2B Platforms, PostgreSQL, React">
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;700&display=swap" rel="stylesheet">
     <link href="styles.css" rel="stylesheet">
 <!--
@@ -66,7 +66,7 @@
             <div class="text-rotator">
                 <div class="text-set active">
                     <h1 class="glitch-text" data-text="DANIEL GARCIA">DANIEL GARCIA</h1>
-                    <p class="subtitle">Senior Software Engineer | Software Architect</p>
+                    <p class="subtitle">Software Architect | Senior Software Engineer</p>
                 </div>
                 <div class="text-set">
                     <h1 class="glitch-text" data-text="B2B PLATFORMS">B2B PLATFORMS</h1>
@@ -126,12 +126,12 @@
                     <h3>Backend & APIs</h3>
                     <p>Production-grade backend development with Python ecosystem. Real-time communication, data pipelines, and third-party integrations for B2B platforms.</p>
                     <ul class="feature-list">
+                        <li>Node.js (NestJS, Express.js) and TypeScript</li>
                         <li>Python (FastAPI, Pandas, Pydantic, SQLAlchemy)</li>
                         <li>REST API design and implementation</li>
-                        <li>Real-time communication (WebSocket, MQTT)</li>
+                        <li>Real-time communication (WebSocket, MQTT, RabbitMQ)</li>
                         <li>Data transformation and ETL pipelines</li>
-                        <li>Third-party API integration (DIAN, WhatsApp)</li>
-                        <li>TypeScript / Node.js</li>
+                        <li>Third-party API integration (DIAN, WhatsApp, Stripe)</li>
                     </ul>
                 </div>
                 <div class="content-panel" id="desktop">
@@ -174,6 +174,29 @@
     <section class="about" id="projects">
         <h2 class="section-title">Selected Projects</h2>
         <div class="about-content">
+            <div class="about-text">
+                <h2>🏢 CAMVendors Ecosystem</h2>
+                <p><strong>Commercial Property Vendor Marketplace + Analytics Warehouse</strong> | Reserve Study Institute</p>
+                <p>Leading the technical team building the full ecosystem behind CAMVendors: the core marketplace platform plus a dedicated analytics data warehouse feeding it real-time intelligence.</p>
+                <p><strong>Key Achievements:</strong></p>
+                <ul class="feature-list">
+                    <li>Vendor deduplication engine with conflict-review API</li>
+                    <li>Two-lane classification: pgvector semantic search + async LLM review</li>
+                    <li>Fixed Stripe payment race condition with atomic transaction guards</li>
+                    <li>Led security remediation: IDOR, unthrottled paid APIs, concurrency bugs</li>
+                </ul>
+                <p><em>Tech: NestJS, Angular, PostgreSQL, Prisma, RabbitMQ, Stripe, pgvector, AWS, Terraform</em></p>
+            </div>
+            <div class="about-visual">
+                <div class="about-graphic-alt">
+                    <div class="hexagon"></div>
+                    <div class="hexagon"></div>
+                    <div class="hexagon"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-content" style="margin-top: 80px;">
             <div class="about-text">
                 <h2>🔄 Conciliator Softseguros Celer</h2>
                 <p><strong>Insurance Data Reconciliation Platform</strong> | Production System</p>
@@ -272,9 +295,20 @@
                 
                 <div style="border-left: 2px solid var(--accent-primary); padding-left: 20px; margin: 20px 0;">
                     <div style="margin-bottom: 25px;">
+                        <h4 style="color: var(--accent-primary); margin-bottom: 5px;">Software Architect</h4>
+                        <p><strong>Reserve Study Institute</strong> | Florida, USA (Remote)</p>
+                        <p style="font-size: 0.9rem; color: var(--text-muted);">March 2026 – Present</p>
+                        <ul class="feature-list" style="margin-top: 10px;">
+                            <li>Leading technical team building the CAMVendors marketplace + analytics warehouse</li>
+                            <li>Vendor deduplication engine and pgvector-based classification pipeline</li>
+                            <li>Fixed Stripe payment race condition; own architecture & security review</li>
+                        </ul>
+                    </div>
+
+                    <div style="margin-bottom: 25px;">
                         <h4 style="color: var(--accent-primary); margin-bottom: 5px;">Full Stack Developer</h4>
-                        <p><strong>Unión Agencia de Seguros</strong> | Bogota, Colombia</p>
-                        <p style="font-size: 0.9rem; color: var(--text-muted);">January 2025 – Present</p>
+                        <p><strong>Unión Agencia de Seguros</strong> | Medellín, Colombia</p>
+                        <p style="font-size: 0.9rem; color: var(--text-muted);">January 2025 – March 2026</p>
                         <ul class="feature-list" style="margin-top: 10px;">
                             <li>Insurance Document Automation System (PyQt6 + PDF generation)</li>
                             <li>Conciliator Softseguros Celer (50,000+ records processed)</li>
@@ -462,7 +496,7 @@
                 <a href="mailto:est.daniel.garciaa@unimilitar.edu.co">Email</a>
                 <a href="#projects">Projects</a>
             </div>
-            <p class="copyright">© 2026 Daniel Garcia Araque. Senior Software Engineer | Software Architect</p>
+            <p class="copyright">© 2026 Daniel Garcia Araque. Software Architect | Senior Software Engineer</p>
         </div>
     </footer>
 <script src="scripts.js"></script>
