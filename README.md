@@ -263,7 +263,7 @@ MinTIC & Universidad Pontificia Bolivariana | 800 hours | December 2021
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/-Portfolio-FF5E00?style=for-the-badge&logo=google-chrome&logoColor=white)](https://danielaraquestudios.github.io/my_CV/)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:est.daniel.garciaa@unimilitar.edu.co)
+[![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ingenieriadaniel@proton.me)
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DanielAraqueStudios)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/danielaraque)
 
